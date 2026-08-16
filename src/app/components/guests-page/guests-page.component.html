@@ -1,4 +1,15 @@
 <section class="quest-page route-stack">
+  <!-- shared icon sprite, referenced via <use> to avoid repeating inline SVG markup -->
+  <svg style="display: none" aria-hidden="true">
+    <symbol id="guest-question-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.2"></circle>
+      <path
+        d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
+      </path>
+      <circle cx="12" cy="15.55" r="0.45"></circle>
+    </symbol>
+  </svg>
+
   <section class="route-card route-card--hero route-card--guest-hero">
     <section class="guest-hero">
       <app-navigation-page></app-navigation-page>
@@ -33,12 +44,8 @@
             <span class="guest-pair__name">Klára Pleskačová</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-              <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="8.2"></circle>
-                <path
-                  d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                </path>
-                <circle cx="12" cy="15.55" r="0.45"></circle>
+              <svg class="guest-pair__question-icon" aria-hidden="true">
+                <use href="#guest-question-icon"></use>
               </svg>
             </span>
           </div>
@@ -47,12 +54,8 @@
             <span class="guest-pair__name">Marie Košťálová</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-              <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="8.2"></circle>
-                <path
-                  d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                </path>
-                <circle cx="12" cy="15.55" r="0.45"></circle>
+              <svg class="guest-pair__question-icon" aria-hidden="true">
+                <use href="#guest-question-icon"></use>
               </svg>
             </span>
           </div>
@@ -118,6 +121,12 @@
           </div>
 
           <div class="guest-pair">
+            <span class="guest-pair__name">Monika Mistrová</span>
+            <span class="guest-pair__amp">&amp;</span>
+            <span class="guest-pair__name">Vojtěch Mistr</span>
+          </div>
+
+          <div class="guest-pair">
             <span class="guest-pair__name">Jakub Gruber</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name">Terka Škopíková</span>
@@ -127,12 +136,8 @@
             <span class="guest-pair__name">Luboš Janšta</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
           </div>
@@ -140,33 +145,31 @@
           <div class="guest-pair">
             <span class="guest-pair__name">Gabriela Jůzová</span>
             <span class="guest-pair__amp">&amp;</span>
-            <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
-                </svg>
-              </span></span>
+            <span class="guest-pair__name">Jan Štancl</span>
           </div>
 
           <div class="guest-pair">
-            <span class="guest-pair__name">Klára Panzerová</span>
+            <span class="guest-pair__name">Klára Panzarová</span>
             <span class="guest-pair__amp">&amp;</span>
-            <span class="guest-pair__name">Pavla Homolová</span>
+            <span class="guest-pair__name">Ondřej Panzar</span>
           </div>
 
           <div class="guest-pair">
             <span class="guest-pair__name">David Zeman</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
+                </svg>
+              </span></span>
+          </div>
+
+          <div class="guest-pair">
+            <span class="guest-pair__name">Pavla Homolová</span>
+            <span class="guest-pair__amp">&amp;</span>
+            <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
           </div>
@@ -187,12 +190,8 @@
             <span class="guest-pair__name">Mirka Dvořáková</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-              <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="8.2"></circle>
-                <path
-                  d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                </path>
-                <circle cx="12" cy="15.55" r="0.45"></circle>
+              <svg class="guest-pair__question-icon" aria-hidden="true">
+                <use href="#guest-question-icon"></use>
               </svg>
             </span>
           </div>
@@ -206,29 +205,23 @@
           <div class="guest-pair">
             <span class="guest-pair__name">Aneta Janků</span>
             <span class="guest-pair__amp">&amp;</span>
-            <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
-                </svg>
-              </span></span>
+            <span class="guest-pair__name">Josef Frank</span>
           </div>
 
           <div class="guest-pair">
             <span class="guest-pair__name">Bára Janků</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
+          </div>
+
+          <div class="guest-pair">
+            <span class="guest-pair__name">Kamila Veselá</span>
+            <span class="guest-pair__amp">&amp;</span>
+            <span class="guest-pair__name">Libor Veselý</span>
           </div>
 
           <div class="guest-pair">
@@ -266,12 +259,8 @@
             <span class="guest-pair__name">Libor Knoflíček</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
           </div>
@@ -284,7 +273,11 @@
           <div class="guest-pair">
             <span class="guest-pair__name">Tomáš Marvan</span>
             <span class="guest-pair__amp">&amp;</span>
-            <span class="guest-pair__name">Míša Hajnová</span>
+            <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
+                </svg>
+              </span></span>
           </div>
 
 
@@ -292,12 +285,8 @@
             <span class="guest-pair__name">Tomáš Marvánek</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
           </div>
@@ -306,12 +295,8 @@
             <span class="guest-pair__name">Jiří Poledňák</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
           </div>
@@ -320,12 +305,8 @@
             <span class="guest-pair__name">Jan Hlavoněk</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
           </div>
@@ -346,12 +327,8 @@
             <span class="guest-pair__name">Štěpánka Huláková</span>
             <span class="guest-pair__amp">&amp;</span>
             <span class="guest-pair__name"> <span class="guest-pair__placeholder" aria-label="doprovod bude upřesněn">
-                <svg class="guest-pair__question-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="12" cy="12" r="8.2"></circle>
-                  <path
-                    d="M10.35 9.35C10.55 8.35 11.25 7.75 12.25 7.75C13.35 7.75 14.05 8.45 14.05 9.4C14.05 11.05 12 11.15 12 12.85">
-                  </path>
-                  <circle cx="12" cy="15.55" r="0.45"></circle>
+                <svg class="guest-pair__question-icon" aria-hidden="true">
+                  <use href="#guest-question-icon"></use>
                 </svg>
               </span></span>
           </div>

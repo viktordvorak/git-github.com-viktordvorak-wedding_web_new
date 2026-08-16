@@ -40,7 +40,7 @@
 
 .page-content--single {
   overflow: hidden;
-  min-height: 720px;
+  min-height: 0;
 }
 
 .page-content--stack {
@@ -68,7 +68,7 @@
   }
 
   .page-content--single {
-    min-height: 760px;
+    min-height: 0;
   }
 }
 
@@ -92,6 +92,6 @@
   }
 
   .page-content--single {
-    min-height: 760px;
+    min-height: 0;
   }
 }
