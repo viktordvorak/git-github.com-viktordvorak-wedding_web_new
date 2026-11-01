@@ -3,6 +3,30 @@
   width: 100%;
 }
 
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.progress-bar--visible {
+  opacity: 1;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background: linear-gradient(90deg, #e3c77a, var(--color-accent));
+  box-shadow: 0 0 6px rgba(201, 166, 70, 0.6);
+  border-radius: 0 2px 2px 0;
+  transition: width 0.3s ease-out;
+}
+
 .app-container {
   width: 100%;
   min-height: 100vh;

@@ -17,36 +17,36 @@ interface GalleryPhoto {
 export class GalleryComponent {
   readonly photos: GalleryPhoto[] = [
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0000.jpg',
+      src: 'assets/images/gallery/svatba1.jpg',
       alt: 'Fotografie z galerie 1'
     },
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0002.jpg',
+      src: 'assets/images/gallery/svatba2.jpg',
       alt: 'Fotografie z galerie 2'
     },
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0008.jpg',
+      src: 'assets/images/gallery/svatba3.jpg',
       alt: 'Fotografie z galerie 3'
     },
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0023.jpg',
+      src: 'assets/images/gallery/svatba4.jpg',
       alt: 'Fotografie z galerie 4'
     },
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0018.jpg',
+      src: 'assets/images/gallery/svatba5.jpg',
       alt: 'Fotografie z galerie 5'
     },
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0020.jpg',
+      src: 'assets/images/gallery/svatba6.jpg',
       alt: 'Fotografie z galerie 6'
     },
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0022.jpg',
+      src: 'assets/images/gallery/svatba7.jpg',
       alt: 'Fotografie z galerie 7'
     },
     {
-      src: 'assets/images/gallery/IMG-20260728-WA0021.jpg',
-      alt: 'Fotografie z galerii 8'
+      src: 'assets/images/gallery/svatba8.jpg',
+      alt: 'Fotografie z galerie 8'
     }
   ];
   selectedPhotoIndex: number | null = null;

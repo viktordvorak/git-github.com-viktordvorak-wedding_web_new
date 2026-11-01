@@ -1,3 +1,15 @@
+<div
+  class="progress-bar"
+  [class.progress-bar--visible]="progressVisible"
+  role="progressbar"
+  aria-label="Načítání stránky"
+  aria-valuemin="0"
+  aria-valuemax="100"
+  [attr.aria-valuenow]="progressVisible ? progress : null"
+>
+  <div class="progress-bar__fill" [style.width.%]="progress"></div>
+</div>
+
 <div class="app-container">
   <app-dark-mode-warning></app-dark-mode-warning>
 
